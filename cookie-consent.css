@@ -95,10 +95,22 @@ body.light-mode #cookie-consent-banner .cookie-consent-reject {
   color: #102039 !important;
 }
 
-/* Keep floating contact controls clear of the consent notice while it is visible. */
-body.cookie-consent-visible .fixed.bottom-6.left-6 {
-  bottom: calc(var(--cookie-consent-height, 150px) + 30px) !important;
-  transition: bottom .2s ease;
+/* Responsive alignment of consent notice and floating contact controls. */
+@media (max-width: 899px) {
+  body.cookie-consent-visible .fixed.bottom-6.left-6 {
+    bottom: calc(var(--cookie-consent-height, 150px) + 30px) !important;
+    transition: bottom .2s ease;
+  }
+}
+@media (min-width: 900px) {
+  body.cookie-consent-visible:has(.fixed.bottom-6.left-6 .phone-fab) .cookie-consent-banner {
+    transform: translateX(2.25rem);
+  }
+  body.cookie-consent-visible .fixed.bottom-6.left-6 {
+    left: calc(50% - 340px - 2.25rem) !important;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px) + max(0px, (var(--cookie-consent-height, 150px) / 2) - 3.875rem)) !important;
+    transition: bottom .2s ease;
+  }
 }
 
 /* Appointment request stages and fee disclosure. */
