@@ -2112,9 +2112,8 @@ document.addEventListener('keydown', function(event) {
                 ];
             } else if (serviceType === 'drafting_review') {
                 options = [
-                    { val: 'civil_commercial_contract', ar: 'صياغة أو فحص عقد مدني أو تجاري (بيع، إيجار، شراكة)', en: 'Civil or Commercial Contract Drafting or Review' },
-                    { val: 'real_estate_contract', ar: 'صياغة أو فحص عقود عقارية كبرى ووحدات إدارية وسكنية', en: 'Major Real Estate & Residential/Administrative Contract Review' },
-                    { val: 'corporate_due_diligence', ar: 'صياغة أو فحص عقود الشركات والشركات الناشئة والفحص النافي للجهالة', en: 'Corporate Contract Drafting, Review & Due Diligence' }
+                    { val: 'civil_contracts', ar: 'صياغة وفحص العقود المدنية (البيع والإيجار والاتفاقات المدنية)', en: 'Civil Contract Drafting and Review (Sale, Lease and Civil Agreements)' },
+                    { val: 'commercial_contracts', ar: 'صياغة وفحص العقود التجارية (الشراكة والتوريد والتوزيع والوكالات التجارية والامتياز التجاري)', en: 'Commercial Contract Drafting and Review (Partnership, Supply, Distribution, Commercial Agency and Franchise Agreements)' }
                 ];
             }
 
@@ -2287,9 +2286,7 @@ document.addEventListener('keydown', function(event) {
                 else if (subOpt === 'urgent') minFeeEGP = 3500;
                 else minFeeEGP = 500;
             } else if (serviceType === 'drafting_review') {
-                if (subOpt === 'civil_commercial_contract') minFeeEGP = 5000;
-                else if (subOpt === 'real_estate_contract') minFeeEGP = 7500;
-                else if (subOpt === 'corporate_due_diligence') minFeeEGP = 12000;
+                if (subOpt === 'commercial_contracts') minFeeEGP = 10000;
                 else minFeeEGP = 5000;
             }
 
