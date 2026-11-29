@@ -44,7 +44,7 @@ async function readLimitedText(response, maxBytes) {
 }
 
 function parseRate(text) {
-  const r=JSON.parse(text)[0]; if(!r || r.base!=="USD" || r.quote!=="EGP" || !Number.isFinite(r.rate) || r.rate<=1 || !r.date) return null; const t=Date.parse(r.date);if(!Number.isFinite(t)||Math.abs(Date.now()-t)>604800000)return null;return {buy:r.rate,sell:r.rate,mid:r.rate,rateDate:r.date};
+  const r=JSON.parse(text)[0]; if(!r || r.base!=="USD" || r.quote!=="EGP" || !Number.isFinite(r.rate) || r.rate<=1 || !r.date) return null; const t=Date.parse(r.date);if(!Number.isFinite(t)||Math.abs(Date.now()-t)>604800000)return null;return {rate:r.rate,mid:r.rate,rateDate:r.date};
 
 }
 
@@ -62,7 +62,7 @@ module.exports = async function handler(req, res) {
     const response = await fetch(SOURCE_URL, {
       headers: {
         'User-Agent': 'Mozilla/5.0 (compatible; AbdullahLawExchangeRate/1.0)',
-        'Accept': 'text/html,application/xhtml+xml',
+        'Accept': 'application/json',
         'Accept-Language': 'en-US,en;q=0.9'
       },
       redirect: 'follow',
