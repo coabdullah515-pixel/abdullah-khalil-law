@@ -1173,7 +1173,6 @@
 <select aria-label="اختر الخدمة القانونية لتحديد التكلفة" aria-labelledby="label-calc-service-type" class="w-full bg-navy-950 border border-gold-500/40 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-gold-500" id="calc-service-type" onchange="updateSubOptions(); calculateFee();">
 <option data-ar="الاستشارات" data-en="Legal Consultations" value="consultation">Legal Consultations</option>
 <option data-ar="فحص وصياغة العقود" data-en="Contract Drafting &amp; Review" value="drafting_review">Contract Drafting &amp; Review</option>
-<option data-ar="اقامة الدعاوي ( أو الطعون )" data-en="Initiating Lawsuits (or Appeals)" value="lawsuit">Initiating Lawsuits (or Appeals)</option>
 </select>
 </div>
 <div>
@@ -1185,9 +1184,9 @@
 </div>
 <div class="bg-navy-950 border border-gold-500/30 rounded-2xl p-6 text-center space-y-3">
 <span class="text-xs text-gold-400 font-bold uppercase tracking-wider block" data-ar="الحد الأدنى للأتعاب" data-en="Minimum Professional Fee">Minimum Professional Fee</span>
-<div class="text-3xl md:text-5xl font-black text-gold-400 font-mono" id="calc-result">1,000 ج.م</div>
+<div class="text-3xl md:text-5xl font-black text-gold-400 font-mono" id="calc-result">500 EGP</div>
 <p aria-live="polite" class="text-xs text-gray-400 mt-2 leading-relaxed" data-ar="متوسط سعر الدولار الرسمي لدى البنك المركزي المصري، وفق آخر بيانات متاحة." data-en="USD/EGP midpoint based on the latest available Central Bank of Egypt data." id="exchange-rate-status">متوسط سعر الدولار الرسمي لدى البنك المركزي المصري، وفق آخر بيانات متاحة.</p>
-<p class="text-xs text-gray-400 mt-2 leading-relaxed" data-ar="تنويه: هذا تقدير استرشادي لا يمثل عرض أتعاب نهائياً أو اتفاقاً ملزماً. ويتحدد المقابل النهائي بعد مراجعة الوقائع والمستندات وتقدير طبيعة العمل ومدته ودرجة تعقيده، والاتفاق عليه كتابةً." data-en="Notice: This is an indicative estimate only and does not constitute a final fee quotation or binding engagement. The final professional fee will be determined after reviewing the facts and documents and assessing the nature, duration and complexity of the work, and will be agreed in writing.">Notice: This is an indicative estimate only and does not constitute a final fee quotation or binding engagement. The final professional fee will be determined after reviewing the facts and documents and assessing the nature, duration and complexity of the work, and will be agreed in writing.</p>
+<p class="text-xs text-gray-400 mt-2 leading-relaxed" data-ar="تنويه: تمثل الأتعاب المبينة الحد الأدنى الاسترشادي، وتتحدد قيمتها النهائية وفقًا لطبيعة الموضوع ونطاق العمل المطلوب، ويتم الاتفاق عليها قبل تقديم الخدمة. ولا تشمل أتعاب الاستشارات القانونية فحص أو دراسة أي مستندات، إذ تُقدَّر أتعاب تلك الأعمال بصورة مستقلة." data-en="Notice: The displayed fees represent indicative minimum fees. Final fees are determined according to the nature and scope of the required work and agreed before the service is provided. Legal consultation fees do not include the examination or review of any documents, which is priced separately.">Notice: The displayed fees represent indicative minimum fees. Final fees are determined according to the nature and scope of the required work and agreed before the service is provided. Legal consultation fees do not include the examination or review of any documents, which is priced separately.</p>
 </div>
 <div class="text-center">
 <a class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-600 hover:to-gold-700 text-navy-950 font-extrabold px-8 py-3.5 rounded-xl text-sm transition-all shadow-xl cursor-pointer" href="https://wa.me/201558115954" id="calc-whatsapp-btn" onclick="sendCalculatorWhatsApp(event)" rel="noopener noreferrer" target="_blank">
@@ -1467,9 +1466,9 @@
 <div>
 <label class="block text-xs font-bold text-gray-300 mb-2" data-ar="نوع الاستشارة أو المقابلة" data-en="Consultation or Meeting Type" for="appt-type" id="label-appt-type">Consultation or Meeting Type</label>
 <select aria-label="نوع المقابلة أو الاستشارة القانونية" aria-labelledby="label-appt-type" class="w-full bg-navy-900 border border-gold-500/40 rounded-xl px-3 py-3.5 text-white text-xs sm:text-sm focus:outline-none focus:border-gold-500" id="appt-type" onchange="adjustAppointmentDate()">
-<option data-ar="استشارة هاتفية مفصلة (خلال ٣ أيام عمل)" data-en="Detailed Phone Consultation (within three working days)" value="phone_72">Detailed Phone Consultation (within three working days)</option>
-<option data-ar="استشارة بالمقابلة الشخصية بالمقر (خلال ٣ أيام عمل)" data-en="In-Person Office Consultation (within three working days)" value="office_72">In-Person Office Consultation (within three working days)</option>
-<option data-ar="استشارة طارئة وعاجلة هاتفية أو بالمقابلة (خلال يوم عمل)" data-en="Urgent Phone or In-Person Consultation (within one working day)" value="urgent_24">Urgent Phone or In-Person Consultation (within one working day)</option>
+<option data-ar="استشارة قانونية هاتفية (خلال ٣ أيام عمل)" data-en="Legal Phone Consultation (within three working days)" value="phone_72">Legal Phone Consultation (within three working days)</option>
+<option data-ar="استشارة قانونية بالمقر أو عن بُعد (خلال ٣ أيام عمل)" data-en="In-Office or Remote Legal Consultation (within three working days)" value="office_72">In-Office or Remote Legal Consultation (within three working days)</option>
+<option data-ar="استشارة قانونية فورية وعاجلة (خلال يوم عمل)" data-en="Immediate and Urgent Legal Consultation (within one working day)" value="urgent_24">Immediate and Urgent Legal Consultation (within one working day)</option>
 </select>
 <p class="appointment-fee-preview" id="appointment-fee-preview" aria-live="polite">Minimum consultation fee is calculated from the selected service and applicant category.</p>
 </div>
@@ -2107,21 +2106,15 @@ document.addEventListener('keydown', function(event) {
             let options = [];
             if (serviceType === 'consultation') {
                 options = [
-                    { val: 'phone', ar: 'استشارة هاتفية تفصيلية (خلال ٣ أيام عمل)', en: 'Detailed Phone Consultation (within three working days)' },
-                    { val: 'office', ar: 'استشارة بالمقابلة الشخصية في المقر (خلال ٣ أيام عمل)', en: 'In-Person Office Consultation (within three working days)' },
-                    { val: 'urgent', ar: 'استشارة طارئة وعاجلة هاتفية أو بالمقابلة (خلال يوم عمل)', en: 'Urgent Phone or In-Person Consultation (within one working day)' }
+                    { val: 'phone', ar: 'استشارة قانونية هاتفية (خلال ٣ أيام عمل)', en: 'Legal Phone Consultation (within three working days)' },
+                    { val: 'office', ar: 'استشارة قانونية بالمقر أو عن بُعد (خلال ٣ أيام عمل)', en: 'In-Office or Remote Legal Consultation (within three working days)' },
+                    { val: 'urgent', ar: 'استشارة قانونية فورية وعاجلة (خلال يوم عمل)', en: 'Immediate and Urgent Legal Consultation (within one working day)' }
                 ];
             } else if (serviceType === 'drafting_review') {
                 options = [
                     { val: 'civil_commercial_contract', ar: 'صياغة أو فحص عقد مدني أو تجاري (بيع، إيجار، شراكة)', en: 'Civil or Commercial Contract Drafting or Review' },
                     { val: 'real_estate_contract', ar: 'صياغة أو فحص عقود عقارية كبرى ووحدات إدارية وسكنية', en: 'Major Real Estate & Residential/Administrative Contract Review' },
                     { val: 'corporate_due_diligence', ar: 'صياغة أو فحص عقود الشركات والشركات الناشئة والفحص النافي للجهالة', en: 'Corporate Contract Drafting, Review & Due Diligence' }
-                ];
-            } else if (serviceType === 'lawsuit') {
-                options = [
-                    { val: 'misdemeanor_family', ar: 'قضايا الجنح، محاكم الأسرة، والأحوال الشخصية (أو الطعون)', en: 'Misdemeanors, Family Court & Personal Status (or Appeals)' },
-                    { val: 'civil_commercial_dispute', ar: 'المنازعات المدنية، التجارية، والعقارية أمام المحاكم الابتدائية والاستئنافية', en: 'Civil, Commercial & Real Estate Disputes (Primary & Appeal)' },
-                    { val: 'felony_economic_administrative', ar: 'قضايا الجنائيات، المحاكم الاقتصادية، ومحاكم مجلس الدولة (أو النقض)', en: 'Felonies, Economic Court, State Council & Cassation' }
                 ];
             }
 
@@ -2286,23 +2279,18 @@ document.addEventListener('keydown', function(event) {
             const clientType = document.getElementById('calc-client-type').value;
             const resultDiv = document.getElementById('calc-result');
             
-            let minFeeEGP = 1000;
+            let minFeeEGP = 500;
 
             if (serviceType === 'consultation') {
-                if (subOpt === 'phone') minFeeEGP = 1000;
+                if (subOpt === 'phone') minFeeEGP = 500;
                 else if (subOpt === 'office') minFeeEGP = 2000;
                 else if (subOpt === 'urgent') minFeeEGP = 3500;
-                else minFeeEGP = 1000;
+                else minFeeEGP = 500;
             } else if (serviceType === 'drafting_review') {
                 if (subOpt === 'civil_commercial_contract') minFeeEGP = 5000;
                 else if (subOpt === 'real_estate_contract') minFeeEGP = 7500;
                 else if (subOpt === 'corporate_due_diligence') minFeeEGP = 12000;
                 else minFeeEGP = 5000;
-            } else if (serviceType === 'lawsuit') {
-                if (subOpt === 'misdemeanor_family') minFeeEGP = 8000;
-                else if (subOpt === 'civil_commercial_dispute') minFeeEGP = 15000;
-                else if (subOpt === 'felony_economic_administrative') minFeeEGP = 25000;
-                else minFeeEGP = 10000;
             }
 
             // إذا كان الموكل أجنبياً، تصبح الأتعاب ضعف أتعاب المواطن المصري
@@ -2318,7 +2306,7 @@ document.addEventListener('keydown', function(event) {
                 }
                 // تحويل الأتعاب باستخدام المتوسط الحسابي لسعري شراء وبيع الدولار المنشورين من البنك المركزي.
                 let minFeeUSD = Math.round(minFeeEGP / Number(exchangeRateData.mid));
-                if (minFeeUSD < 20) minFeeUSD = 20;
+                if (serviceType !== 'consultation' && minFeeUSD < 20) minFeeUSD = 20;
                 resultDiv.textContent = `$${minFeeUSD.toLocaleString('en-US')} USD`;
             } else {
                 const formattedMin = minFeeEGP.toLocaleString('en-US');
@@ -2359,7 +2347,7 @@ document.addEventListener('keydown', function(event) {
         function getAppointmentFee() {
             const isForeigner = document.getElementById('appt-client-type')?.value === 'foreigner';
             const type = document.getElementById('appt-type')?.value || 'phone_72';
-            const egyptianFees = { phone_72: 1000, office_72: 2000, urgent_24: 3500 };
+            const egyptianFees = { phone_72: 500, office_72: 2000, urgent_24: 3500 };
             const baseFee = egyptianFees[type] || egyptianFees.phone_72;
             return isForeigner ? baseFee * 2 : baseFee;
         }
@@ -2368,9 +2356,9 @@ document.addEventListener('keydown', function(event) {
             const typeSelect = document.getElementById('appt-type');
             if (!typeSelect) return;
             const definitions = [
-                { value: 'phone_72', ar: 'استشارة هاتفية مفصلة (خلال ٣ أيام عمل)', en: 'Detailed Phone Consultation (within three working days)' },
-                { value: 'office_72', ar: 'استشارة بالمقابلة الشخصية بالمقر (خلال ٣ أيام عمل)', en: 'In-Person Office Consultation (within three working days)' },
-                { value: 'urgent_24', ar: 'استشارة طارئة وعاجلة هاتفية أو بالمقابلة (خلال يوم عمل)', en: 'Urgent Phone or In-Person Consultation (within one working day)' }
+                { value: 'phone_72', ar: 'استشارة قانونية هاتفية (خلال ٣ أيام عمل)', en: 'Legal Phone Consultation (within three working days)' },
+                { value: 'office_72', ar: 'استشارة قانونية بالمقر أو عن بُعد (خلال ٣ أيام عمل)', en: 'In-Office or Remote Legal Consultation (within three working days)' },
+                { value: 'urgent_24', ar: 'استشارة قانونية فورية وعاجلة (خلال يوم عمل)', en: 'Immediate and Urgent Legal Consultation (within one working day)' }
             ];
             definitions.forEach(def => {
                 const option = Array.from(typeSelect.options).find(item => item.value === def.value);
@@ -2387,8 +2375,8 @@ document.addEventListener('keydown', function(event) {
             if (!preview) return;
             const amount = getAppointmentFee().toLocaleString('en-US');
             preview.textContent = currentLang === 'en'
-                ? `Minimum consultation fee: ${amount} EGP. The final fee is confirmed after reviewing the request.`
-                : `الحد الأدنى لأتعاب الاستشارة: ${amount} ج.م. وتُحدد القيمة النهائية بعد مراجعة الطلب.`;
+                ? `Minimum consultation fee: ${amount} EGP. The final fee is agreed before the consultation. Document review is priced separately.`
+                : `الحد الأدنى لأتعاب الاستشارة: ${amount} ج.م. ويتم الاتفاق على الأتعاب النهائية قبل تقديم الاستشارة. ولا تشمل الأتعاب فحص أو دراسة المستندات.`;
         }
         function checkInputValidity(input) {
             if (currentLang === 'en') {
